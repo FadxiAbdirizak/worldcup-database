@@ -1,0 +1,23 @@
+cat insert_data.sh
+cat queries.sh
+cat insert_data.sh
+echo "===================="
+cat queries.shchmod +x insert_data.sh
+chmod +x queries.sh./insert_data.sh
+./insert_data.sh
+psql --username=freecodecamp --dbname=worldcup
+./insert_data.sh
+cat insert_data.sh
+./insert_data.sh
+echo $?chmod +x insert_data.sh
+chmod +x queries.shls -l insert_data.sh queries.sh
+ls --color=auto -l insert_data.sh queries.sh
+chmod u+x insert_data.shchmod u+x queries.sh
+chmod u+x queries.sh
+ls --color=auto -l insert_data.sh queries.sh
+chmod u+x insert_data.shchmod u+x queries.sh
+chmod u+x insert_data.sh
+ls --color=auto -l insert_data.sh
+./insert_data.sh
+psql --username=freecodecamp --dbname=worldcup
+./queries.sh
